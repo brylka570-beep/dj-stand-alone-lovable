@@ -1,0 +1,1 @@
+# dj-stand-alone-lovable
